@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html id="root" class="dark">
+<head>
+  <title>Dark Mode</title>
+  <link rel="stylesheet" href="output.css">
+  <script>
+    function changeMode(){
+     let el = document.getElementById('root');
+     if(el.className=="dark"){
+      document.getElementById('root').className="light"
+      document.getElementById('selectMode').innerText= 'Apply Dark Mode'
+     }
+     else{
+      document.getElementById('root').className="dark"
+      document.getElementById('selectMode').innerText= 'Apply Light Mode'
+     }
+    }
+  </script>
+</head>
+<body>
+  <header></header>
+  <main class="dark:bg-slate-900 dark:text-white">
+    <button id="selectMode" class="border border-3 rounded-lg m-2 p-1 transition duration-500 cursor-pointer dark:bg-slate-900 dark:text-white hover:bg-slate-600 hover:scale-105 hover:border-blue-500 hover:text-blue-200" onclick = "changeMode()">Apply Dark Mode</button>
+    <section class="">
+      <h1 class="text-3xl font-bold">Dark mode test with tailwind css</h1>
+    </section>
+    <section>
+      <div>
+      <h1 class="text-2xl font-bold ">Code step by step</h1> 
+      </div>
+      <div class="border border border-3 flex m-20 w-125 h-16">
+        <div class="bg-green-300 size-10 m-2"></div> 
+        <div class=" pr-[100px] m-3">Box with Dark mode</div>
+      </div>  
+    </section>
+  </main> 
+  <footer></footer>
+</body>
+</html>
